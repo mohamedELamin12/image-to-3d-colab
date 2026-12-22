@@ -1,0 +1,11 @@
+# Colab already has torch, torchvision, pillow, matplotlib, numpy and plotly.
+# The notebook runs: %pip install -q "transformers>=4.45" accelerate
+transformers>=4.45
+accelerate
+numpy
+pillow
+matplotlib
+
+# Local helper tests only need numpy:
+#   pip install numpy
+#   python -m unittest discover -s tests -t .
